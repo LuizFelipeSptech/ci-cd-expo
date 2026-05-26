@@ -33,4 +33,3 @@ npm test -- --coverage
 4. **Verificar a cobertura** até atingir 100%
 
 **Objetivo alcançado quando:** A cobertura de testes atingir 100% em todas as métricas (linhas, branches, funções).
-
